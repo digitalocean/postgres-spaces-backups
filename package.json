@@ -16,7 +16,7 @@
     "typescript": "^5.4.4"
   },
   "dependencies": {
-    "@aws-sdk/client-s3": "^3.901.0",
+    "@aws-sdk/client-s3": "^3.1027.0",
     "@aws-sdk/lib-storage": "^3.901.0",
     "dotenv": "^17.2.3",
     "envsafe": "^2.0.3",
